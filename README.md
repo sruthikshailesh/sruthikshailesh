@@ -131,10 +131,6 @@ I'm a first-year undergraduate developer who learns by building: every idea beco
   <img src="https://streak-stats.demolab.com?user=sruthikshailesh&hide_border=true&background=0b0f1a&stroke=1f2638&ring=2f6bff&fire=5b8cff&currStreakNum=eef2fb&sideNums=eef2fb&currStreakLabel=5b8cff&sideLabels=7d869c&dates=7d869c" alt="Contribution streak">
 </p>
 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=sruthikshailesh&bg_color=0b0f1a&color=7d869c&line=2f6bff&point=eef2fb&area=true&area_color=2f6bff&hide_border=true&custom_title=Contribution%20activity" alt="Contribution activity graph">
-</p>
-
 <br>
 
 <p align="center">
