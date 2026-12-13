@@ -123,7 +123,7 @@ I'm a first-year undergraduate developer who learns by building: every idea beco
 ## &nbsp;● GitHub at a glance
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sruthikshailesh&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0b0f1a&title_color=5b8cff&text_color=eef2fb&icon_color=2f6bff&ring_color=2f6bff&rank_icon=github" alt="GitHub stats">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=sruthikshailesh&show_icons=true&hide_border=true&bg_color=0b0f1a&title_color=5b8cff&text_color=eef2fb&icon_color=2f6bff&ring_color=2f6bff&rank_icon=github" alt="GitHub stats">
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sruthikshailesh&layout=compact&langs_count=8&hide_border=true&bg_color=0b0f1a&title_color=5b8cff&text_color=eef2fb" alt="Most used languages">
 </p>
 
